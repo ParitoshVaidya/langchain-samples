@@ -1,0 +1,6 @@
+langchain-ollama
+langchain-chroma
+langchain-text-splitters
+langgraph
+streamlit
+python-dotenv
